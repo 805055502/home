@@ -1,5 +1,7 @@
 .idea
 
+test
+
 # wrangler files
 .wrangler
 .dev.vars*
